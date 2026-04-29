@@ -1,5 +1,4 @@
 first line in main branch
 second line in feature branch
 third line in main branch
-
-fifth in feature
+fourth line in feature
